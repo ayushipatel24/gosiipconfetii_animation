@@ -49,10 +49,11 @@ export const Header = () => {
           {/* Logo */}
           <div className="flex-shrink-0">
             <img 
-              src="/logo.png" 
+              src="/logo.svg" 
               alt="Gossip Confetti Logo" 
               className="h-12 w-auto"
             />
+            
           </div>
 
           {/* Desktop Navigation */}
